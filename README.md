@@ -34,19 +34,18 @@ I'm using GitHub to document my university projects, practical work and ongoing 
 
 ## University projects
 
-### Digital forensic investigation
+### [Digital forensic investigation](https://github.com/tahirmalik-cyber/digital-forensics-investigation)
 
-Examined digital evidence using FTK Imager and Autopsy. The investigation involved hash verification, file analysis, password recovery and documenting forensic findings.
+Examined digital evidence using FTK Imager and Autopsy, including hash verification, file analysis, password recovery and forensic reporting.
 
-### Enterprise network design
+### [Enterprise network design](https://github.com/tahirmalik-cyber/enterprise-network-design)
 
-Designed and configured a simulated network for 144 hosts using Cisco Packet Tracer. This involved subnetting, routing configuration and connectivity testing.
+Designed and configured a simulated network for 144 departmental hosts using Cisco Packet Tracer, VLSM and EIGRP routing.
 
-### Koala learning platform
+### [Koala learning platform](https://github.com/tahirmalik-cyber/koala-learning-platform)
 
-Worked on a web-based learning platform with user authentication, password hashing and different access permissions for students, educators and administrators. The project achieved 20 passing automated tests.
+Developed a web-based learning platform with user authentication, password hashing and role-based access control. The project achieved 20 passing automated tests.
 
-I'm currently preparing portfolio versions of these projects.
 
 ## Current interests
 
